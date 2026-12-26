@@ -1,0 +1,13 @@
+{
+  "name": "skills-marketplace",
+  "owner": { "name": "fuzzrain" },
+  "metadata": { "description": "Marketplace for the skills CLI and find-skills skill" },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "Find and install agent skills from the open skills ecosystem.",
+      "skills": ["./skills/find-skills"]
+    }
+  ]
+}
